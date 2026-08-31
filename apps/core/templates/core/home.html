@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %}Home | Django Starter{% endblock %}
+
+{% block content %}
+
+<section class="mx-auto max-w-7xl px-6 py-24">
+
+  <div class="max-w-3xl">
+
+    <p class="mb-4 font-semibold text-blue-400">
+      Django Starter
+    </p>
+
+    <h1 class="text-4xl font-bold tracking-tight sm:text-6xl">
+      Start building your next Django application.
+    </h1>
+
+    <p class="mt-6 text-lg leading-8 text-slate-300">
+      A reusable Django development foundation with Python,
+      Tailwind CSS, Ruff, environment variables and Git already configured.
+    </p>
+
+    <div class="mt-10">
+      <a
+        href="/admin/"
+        class="inline-flex rounded-lg bg-blue-600 px-5 py-3 font-semibold
+               text-white transition hover:bg-blue-500"
+      >
+        Django Admin
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+{% endblock %}
