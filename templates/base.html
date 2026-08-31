@@ -11,15 +11,23 @@
   </title>
 
   <link rel="stylesheet" href="{% static 'css/output.css' %}">
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="{% static 'images/favicon.svg' %}"
+  >
 </head>
 
 <body class="min-h-screen bg-slate-950 text-slate-100">
 
   {% include "includes/navbar.html" %}
 
-  <main>
+  <main class="mx-auto w-full max-w-7xl px-6 py-12">
     {% block content %}{% endblock %}
   </main>
+
+  {% block scripts %}{% endblock %}
 
 </body>
 </html>
