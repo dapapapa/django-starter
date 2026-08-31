@@ -1,0 +1,42 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django local database
+db.sqlite3
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Django generated files
+staticfiles/
+media/
+
+# Test / coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Node / Tailwind
+node_modules/
+npm-debug.log*
+
+# Ruff
+.ruff_cache/
